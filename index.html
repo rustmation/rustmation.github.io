@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Rustmation is an open-source, self-hosted workflow automation tool. Build flows visually, inspect runs node by node, and scale execution with Rust workers.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rustmation — Visual workflow automation you can self-host">
+    <meta property="og:description" content="Build flows visually, see what each node did, and run it all on your own infrastructure.">
+    <meta property="og:url" content="https://rustmation.com/">
+    <meta property="og:image" content="https://rustmation.com/assets/workflow-editor.webp">
+    <meta property="og:image:alt" content="The Rustmation workflow editor showing two branches of an order-routing flow">
+    <link rel="canonical" href="https://rustmation.com/">
+    <link rel="icon" type="image/svg+xml" href="./assets/rustmation.svg">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Rustmation — Visual workflow automation you can self-host</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./" aria-label="Rustmation home">
+          <img src="./assets/rustmation.svg" alt="" width="40" height="40">
+          <span>rust<span class="brand-accent">mation</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#workflow">See the editor</a>
+          <a href="https://docs.rustmation.com/">Docs</a>
+          <a href="https://github.com/rustmation/rustmation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="headline">
+        <div class="wrap">
+          <div class="hero-intro">
+            <div>
+              <p class="project-label">Open-source workflow automation</p>
+              <h1 id="headline">Draw the flow.<br>Run it yourself.</h1>
+            </div>
+            <div class="hero-aside">
+              <p>Connect services on a visual canvas, test each step, and run your automations on your own infrastructure.</p>
+              <div class="actions">
+                <a class="button button-primary" href="https://docs.rustmation.com/">Read the docs</a>
+                <a class="button button-outline" href="https://github.com/rustmation/rustmation">View source</a>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-figure" id="workflow">
+            <div class="workbench">
+              <a class="screenshot hero-screenshot" href="./assets/workflow-editor.webp" aria-label="Open full-size screenshot of the workflow editor">
+                <img src="./assets/workflow-editor.webp" width="1770" height="960" alt="Order-routing workflow in the Rustmation editor, branching into priority and standard queues before building a receipt" fetchpriority="high">
+              </a>
+            </div>
+            <figcaption class="hero-caption">
+              <strong>Workflow editor</strong>
+              <span>Route incoming orders through priority or standard fulfillment.</span>
+              <a href="./assets/workflow-editor.webp">View full size</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="inspect" aria-labelledby="inspect-title">
+        <div class="wrap inspect-grid">
+          <div class="inspect-copy">
+            <h2 id="inspect-title">See what each step did.</h2>
+            <p>Open any step in a run to see its input, output, and status. Follow the records through both branches and check the final result before you publish.</p>
+          </div>
+          <figure>
+            <a class="screenshot inspector-screenshot" href="./assets/run-inspector.webp" aria-label="Open full-size screenshot of the run inspector">
+              <img src="./assets/run-inspector.webp" width="1770" height="960" alt="A successful Rustmation run with the Build receipt node selected and its output records visible" loading="lazy" decoding="async">
+            </a>
+            <figcaption class="inspect-caption">
+              <span>Run inspector showing the receipts from the same workflow.</span>
+              <a href="./assets/run-inspector.webp">View full size</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="capabilities" aria-labelledby="capabilities-title">
+        <div class="wrap capabilities-grid">
+          <h2 id="capabilities-title">From a draft to a running system.</h2>
+          <dl>
+            <div>
+              <dt>Choose what starts the flow</dt>
+              <dd>Run it on demand, set a schedule, or trigger it with a webhook.</dd>
+            </div>
+            <div>
+              <dt>Use AI where it helps</dt>
+              <dd>Call models from a workflow, use the flow assistant in the editor, or manage flows from an MCP client.</dd>
+            </div>
+            <div>
+              <dt>Add workers as you grow</dt>
+              <dd>Rust workers pull jobs from a shared PostgreSQL queue. Add workers to increase execution capacity.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Rustmation · MIT-licensed</span>
+        <nav aria-label="Footer navigation">
+          <a href="https://docs.rustmation.com/">Documentation</a>
+          <a href="https://github.com/rustmation/rustmation">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
