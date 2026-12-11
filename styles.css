@@ -70,17 +70,13 @@ a:focus-visible {
 }
 
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  font-size: 1.35rem;
-  font-weight: 750;
-  letter-spacing: -0.045em;
-  text-decoration: none;
+  max-width: 100%;
 }
 
-.brand-accent {
-  color: var(--mint);
+.brand img {
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
 
 .site-nav, .footer-inner nav {
