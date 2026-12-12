@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Debug Wormation workflows with breakpoints, retained execution data, single-node tests, and run timings.">
+    <link rel="canonical" href="https://wormation.com/features/workflow-debugging.html">
+    <link rel="icon" type="image/svg+xml" href="../assets/wormation-favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+    <title>Workflow debugging | Wormation</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="Wormation home">
+          <img src="../assets/wormation-logo.svg" alt="" width="220" height="48">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#features">All features</a>
+          <a href="https://docs.wormation.com/">Docs</a>
+          <a href="https://github.com/wormation/wormation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero feature-hero">
+        <div class="wrap">
+          <h1>Debug one step at a time</h1>
+          <p>See which branches ran, inspect what each step received and produced, and retest a change without running the whole workflow again.</p>
+        </div>
+      </header>
+      <div class="wrap feature-body">
+        <div class="feature-detail-grid">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title">Pause, inspect, and retest</h2>
+            <p>Set a breakpoint before a node in an interactive run. Check its input while the run is paused, then continue or cancel. Automatic runs ignore editor breakpoints.</p>
+            <p>Load retained input from a past execution and select <strong>Test this node</strong> to run just that step with the current draft settings. Open <strong>Trace</strong> to see when steps ran and where time went.</p>
+            <p><a href="https://docs.wormation.com/wormation/latest/editor-tools.html">Explore the editor’s debugging tools</a>.</p>
+          </section>
+          <section class="feature-example" aria-labelledby="example-title">
+            <h2 id="example-title">Retest a receipt</h2>
+            <p>If a receipt is missing a field, open the past execution and inspect what reached <strong>Build receipt</strong>. Fix the mapping in the draft and retest that step with the same retained input, without rerunning fulfillment.</p>
+            <a class="screenshot" href="../assets/run-inspector.webp" aria-label="Open full-size run inspector screenshot">
+              <img src="../assets/run-inspector.webp" width="1770" height="960" alt="Run inspector showing the Build receipt node and its output records">
+            </a>
+          </section>
+        </div>
+        <nav class="feature-related" aria-label="Related features">
+          <strong>Related features</strong>
+          <a href="./visual-workflow-builder.html">Visual workflow builder</a>
+          <a href="./in-app-help.html">In-app Help and error details</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Wormation · MIT-licensed</span>
+        <a href="https://github.com/wormation/wormation/releases">Release notes</a>
+      </div>
+    </footer>
+  </body>
+</html>

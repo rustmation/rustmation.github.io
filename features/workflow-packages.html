@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Publish workflows separately from drafts and share related workflows as versioned packages in Wormation Library.">
+    <link rel="canonical" href="https://wormation.com/features/workflow-packages.html">
+    <link rel="icon" type="image/svg+xml" href="../assets/wormation-favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+    <title>Publish and reuse workflows | Wormation</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="Wormation home">
+          <img src="../assets/wormation-logo.svg" alt="" width="220" height="48">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#features">All features</a>
+          <a href="https://docs.wormation.com/">Docs</a>
+          <a href="https://github.com/wormation/wormation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero feature-hero">
+        <div class="wrap">
+          <h1>Publish and reuse workflows</h1>
+          <p>Edit a draft while the published workflow keeps running. Use Library to group related workflows into releases that other workflows can call.</p>
+        </div>
+      </header>
+      <div class="wrap feature-body">
+        <div class="feature-detail-grid">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title">Choose what callers depend on</h2>
+            <p>Designate a package entry point and define the fields it accepts and returns. Test the entry before publishing, then use <strong>Call Package Entry</strong> to select a package, release, and entry by name.</p>
+            <p>Existing callers keep using the release they selected. Import or export releases between installations, bind credentials locally, and set non-secret variables per environment.</p>
+            <p><a href="https://docs.wormation.com/wormation/latest/flow-packages.html">Read the Library and package guide</a>.</p>
+          </section>
+          <section class="feature-example" aria-labelledby="example-title">
+            <h2 id="example-title">Share order validation</h2>
+            <p>Publish a <strong>Validate order</strong> entry that your storefront and marketplace workflows can both call. Release revised rules as v2, then move each caller off v1 when it’s ready.</p>
+          </section>
+        </div>
+        <nav class="feature-related" aria-label="Related features">
+          <strong>Related features</strong>
+          <a href="./workflow-debugging.html">Workflow debugging</a>
+          <a href="./workflow-archive.html">Archiving and bundle export</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Wormation · MIT-licensed</span>
+        <a href="https://github.com/wormation/wormation/releases">Release notes</a>
+      </div>
+    </footer>
+  </body>
+</html>

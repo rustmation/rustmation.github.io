@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Merge records from multiple branches and read, write, or convert files as part of a Wormation workflow.">
+    <link rel="canonical" href="https://wormation.com/features/data-and-files.html">
+    <link rel="icon" type="image/svg+xml" href="../assets/wormation-favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+    <title>Merge data and handle files | Wormation</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="Wormation home">
+          <img src="../assets/wormation-logo.svg" alt="" width="220" height="48">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#features">All features</a>
+          <a href="https://docs.wormation.com/">Docs</a>
+          <a href="https://github.com/wormation/wormation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero feature-hero">
+        <div class="wrap">
+          <h1>Merge data and handle files</h1>
+          <p>Bring records from different workflow branches together, keep track of their source rows, and turn the results into files other systems can use.</p>
+        </div>
+      </header>
+      <div class="wrap feature-body">
+        <div class="feature-detail-grid">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title">Combine, convert, and send</h2>
+            <p>Use <strong>Merge</strong> to combine records from up to four branches by position or by matching fields. Matching fields are useful when two datasets use different names for the same identifier.</p>
+            <p>Read and write JSON files within a run, convert binary files to Base64 and back, or use the CSV nodes to move tabular data. Pass file references between steps that read, transform, or upload the file.</p>
+            <p><a href="https://docs.wormation.com/wormation/latest/integrations.html">Explore data and file integrations</a>.</p>
+          </section>
+          <section class="feature-example" aria-labelledby="example-title">
+            <h2 id="example-title">Build an order export</h2>
+            <p>Combine the order, payment, and shipping records by order ID. Write the merged record to a JSON file and pass it to the S3 Storage node for upload.</p>
+          </section>
+        </div>
+        <nav class="feature-related" aria-label="Related features">
+          <strong>Related features</strong>
+          <a href="./internal-tables.html">Internal Tables</a>
+          <a href="./workflow-debugging.html">Workflow debugging</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Wormation · MIT-licensed</span>
+        <a href="https://github.com/wormation/wormation/releases">Release notes</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Use AI nodes and the flow assistant, manage workflows from an MCP client, or publish a workflow as an MCP tool.">
+    <link rel="canonical" href="https://wormation.com/features/ai-and-mcp.html">
+    <link rel="icon" type="image/svg+xml" href="../assets/wormation-favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+    <title>AI and MCP | Wormation</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="Wormation home">
+          <img src="../assets/wormation-logo.svg" alt="" width="220" height="48">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#features">All features</a>
+          <a href="https://docs.wormation.com/">Docs</a>
+          <a href="https://github.com/wormation/wormation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero feature-hero">
+        <div class="wrap">
+          <h1>Use AI and connect MCP clients</h1>
+          <p>Call AI models inside a workflow, ask the editor’s assistant for draft changes, or connect an external client using the Model Context Protocol (MCP).</p>
+        </div>
+      </header>
+      <div class="wrap feature-body">
+        <div class="feature-detail-grid">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title">Work in the editor or through MCP</h2>
+            <p>Use AI nodes to classify input, extract structured fields, or generate embeddings. In the editor, the <strong>Flow assistant</strong> can suggest an expression, propose draft changes for review, or explain a recorded execution.</p>
+            <p>For workflow administration, give an MCP client a scoped token to build, run, or inspect flows. To expose just one automation, publish it as an MCP tool with its own input contract, result port, and endpoint token.</p>
+            <p><a href="https://docs.wormation.com/wormation/latest/ai-nodes.html">Explore AI nodes</a> or <a href="https://docs.wormation.com/wormation/latest/team-access.html#_publish_workflows_as_mcp_tools">publish a workflow as a tool</a>.</p>
+          </section>
+          <section class="feature-example" aria-labelledby="example-title">
+            <h2 id="example-title">Offer an order lookup tool</h2>
+            <p>Publish a workflow that accepts an order ID and returns its shipping status. An MCP client can call that tool without permission to edit the workflow or browse other flows.</p>
+          </section>
+        </div>
+        <nav class="feature-related" aria-label="Related features">
+          <strong>Related features</strong>
+          <a href="./workflow-packages.html">Workflow packages</a>
+          <a href="./workflow-debugging.html">Workflow debugging</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Wormation · MIT-licensed</span>
+        <a href="https://github.com/wormation/wormation/releases">Release notes</a>
+      </div>
+    </footer>
+  </body>
+</html>

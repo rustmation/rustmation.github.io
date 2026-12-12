@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#081f33">
-    <meta name="description" content="Wormation is an open-source, self-hosted workflow automation tool. Build flows visually, inspect runs node by node, and scale execution with Rust workers.">
+    <meta name="description" content="Wormation is open-source workflow automation you can self-host. Build and debug flows visually, use shared tables, and publish reusable workflow packages.">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Wormation — Visual workflow automation you can self-host">
     <meta property="og:description" content="Build flows visually, see what each node did, and run it all on your own infrastructure.">
@@ -25,6 +25,7 @@
         </a>
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#workflow">See the editor</a>
+          <a href="#features">Features</a>
           <a href="https://docs.wormation.com/">Docs</a>
           <a href="https://github.com/wormation/wormation">GitHub</a>
         </nav>
@@ -34,6 +35,9 @@
     <main id="main">
       <section class="hero" aria-labelledby="headline">
         <div class="wrap">
+          <aside class="development-notice" aria-label="Project stability">
+            <p><strong>Under heavy development.</strong> Major changes are underway. Features may break, and upgrades can require changes to existing workflows or integrations. Try Wormation in a test environment and <a href="https://github.com/wormation/wormation/releases">check the release notes</a> before upgrading.</p>
+          </aside>
           <div class="hero-intro">
             <div>
               <p class="project-label">Open-source workflow automation</p>
@@ -67,7 +71,7 @@
         <div class="wrap inspect-grid">
           <div class="inspect-copy">
             <h2 id="inspect-title">See what each step did.</h2>
-            <p>Open any step in a run to see its input, output, and status. Follow the records through both branches and check the final result before you publish.</p>
+            <p>Follow the data through each branch and inspect any step’s input, output, and status. Pause a test run at a breakpoint or reuse data from a past run to retest one step.</p>
           </div>
           <figure>
             <a class="screenshot inspector-screenshot" href="./assets/run-inspector.webp" aria-label="Open full-size screenshot of the run inspector">
@@ -81,21 +85,109 @@
         </div>
       </section>
 
-      <section class="capabilities" aria-labelledby="capabilities-title">
-        <div class="wrap capabilities-grid">
-          <h2 id="capabilities-title">From a draft to a running system.</h2>
+      <section class="feature-section" id="features" aria-labelledby="features-title">
+        <div class="wrap feature-grid">
+          <h2 id="features-title">What you can do with Wormation</h2>
           <dl>
             <div>
-              <dt>Choose what starts the flow</dt>
-              <dd>Run it on demand, set a schedule, or trigger it with a webhook.</dd>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+                  <rect x="15" y="9" width="6" height="6" rx="1"></rect>
+                  <rect x="3" y="15" width="6" height="6" rx="1"></rect>
+                  <path d="M9 6h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9m4-6h2"></path>
+                </svg>
+                <a href="./features/visual-workflow-builder.html">Build and trigger workflows visually</a>
+              </dt>
+              <dd>Connect APIs, databases, and other services on a canvas. Run workflows on demand, on a schedule, through webhooks, or in response to events like new email or MQTT messages.</dd>
             </div>
             <div>
-              <dt>Use AI where it helps</dt>
-              <dd>Call models from a workflow, use the flow assistant in the editor, or manage flows from an MCP client.</dd>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="7" y="6" width="10" height="14" rx="5"></rect>
+                  <path d="M9 6 7 3m8 3 2-3M7 10 3 8m4 6H3m5 3-4 3m13-10 4-2m-4 6h4m-5 3 4 3M7 11h10m-5 0v9"></path>
+                </svg>
+                <a href="./features/workflow-debugging.html">Debug one step at a time</a>
+              </dt>
+              <dd>Test a draft before publishing, inspect its run timings, and retest a node without rerunning the whole workflow.</dd>
             </div>
             <div>
-              <dt>Add workers as you grow</dt>
-              <dd>Rust workers pull jobs from a shared PostgreSQL queue. Add workers to increase execution capacity.</dd>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 9 8-4.5M12 12 4 7.5m8 4.5v9M8 5.25l8 4.5"></path>
+                </svg>
+                <a href="./features/workflow-packages.html">Publish and reuse workflows</a>
+              </dt>
+              <dd>Keep draft edits separate from published versions. In Library, publish related workflows as a package and call a specific release from another workflow. Set variables per environment.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="18" height="5" rx="1"></rect>
+                  <path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9m-9 4h4"></path>
+                </svg>
+                <a href="./features/workflow-archive.html">Archive and export workflows</a>
+              </dt>
+              <dd>Archive or restore standalone workflows while keeping their saved versions and retained run history. Download multiple drafts together as one bundle.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M3 9h18M3 14.5h18M9 9v11m6-11v11"></path>
+                </svg>
+                <a href="./features/internal-tables.html">Share data with Internal Tables</a>
+              </dt>
+              <dd>Edit data in a spreadsheet-style grid, link rows across tables, and save filters as shared views. Use workflows to look up customers and record requests without connecting a separate database.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M3 5h4l5 7m-9 7h4l5-7h9m-4-4 4 4-4 4"></path>
+                </svg>
+                <a href="./features/data-and-files.html">Merge data and handle files</a>
+              </dt>
+              <dd>Combine up to four branches by row position or matching fields and trace the result back to its source rows. Read and write JSON files within a run, or convert files to Base64 and back.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m10 3 2.2 6.8L19 12l-6.8 2.2L10 21l-2.2-6.8L1 12l6.8-2.2L10 3Zm9 0v5m-2.5-2.5h5m-2.5 10v5m-2.5-2.5h5"></path>
+                </svg>
+                <a href="./features/ai-and-mcp.html">Use AI and connect MCP clients</a>
+              </dt>
+              <dd>Call models from a workflow or ask the editor’s assistant for draft changes. Build, run, and inspect workflows from an MCP client, or publish a workflow as an MCP tool.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m7 9 3 3-3 3m6 0h4"></path>
+                </svg>
+                <a href="./features/ssh-commands.html">Run approved SSH commands</a>
+              </dt>
+              <dd>Run operator-approved commands on known SSH hosts. Interrupted commands aren’t automatically run again.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="18" height="7" rx="2"></rect>
+                  <rect x="3" y="13" width="18" height="7" rx="2"></rect>
+                  <path d="M7 7.5h.01M7 16.5h.01m4-9h6m-6 9h6"></path>
+                </svg>
+                <a href="./features/self-hosting.html">Run on your own infrastructure</a>
+              </dt>
+              <dd>Self-host with Docker Compose or Helm. Rust workers pull jobs from a shared PostgreSQL queue, so you can add workers as demand grows.</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="feature-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M20 14a3 3 0 0 1-3 3H9l-5 4v-7a3 3 0 0 1-1-2V6a3 3 0 0 1 3-3h11a3 3 0 0 1 3 3v8Z"></path>
+                  <path d="M9 8.5a2.5 2.5 0 1 1 4.6 1.4c-.5.7-2.1 1.1-2.1 2.1m0 2.5h.01"></path>
+                </svg>
+                <a href="./features/in-app-help.html">In-app Help and clearer error reports</a>
+              </dt>
+              <dd>Open the relevant User Guide article without leaving your work. Error messages stay visible until dismissed, and <strong>Copy error</strong> includes details such as the failed run and step when available.</dd>
             </div>
           </dl>
         </div>

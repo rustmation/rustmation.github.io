@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081f33">
+    <meta name="description" content="Run predefined, operator-approved SSH operations from a Wormation workflow and use their results in later steps.">
+    <link rel="canonical" href="https://wormation.com/features/ssh-commands.html">
+    <link rel="icon" type="image/svg+xml" href="../assets/wormation-favicon.svg">
+    <link rel="stylesheet" href="../styles.css">
+    <title>Approved SSH commands | Wormation</title>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../" aria-label="Wormation home">
+          <img src="../assets/wormation-logo.svg" alt="" width="220" height="48">
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="../#features">All features</a>
+          <a href="https://docs.wormation.com/">Docs</a>
+          <a href="https://github.com/wormation/wormation">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="hero feature-hero">
+        <div class="wrap">
+          <h1>Run approved SSH commands</h1>
+          <p>Include a predefined remote operation in a workflow and use its exit status or output in the next step.</p>
+        </div>
+      </header>
+      <div class="wrap feature-body">
+        <div class="feature-detail-grid">
+          <section aria-labelledby="how-title">
+            <h2 id="how-title">Choose a named operation</h2>
+            <p>The installation operator enables <strong>SSH Command</strong> and approves each operation for a specific host and credential. In the editor, choose the approved operation ID and its matching SFTP credential. Workflow items can’t supply command text or arguments.</p>
+            <p>Wormation checks the pinned host key and returns the exit code, standard output, and standard error. If a command is interrupted without a confirmed result, Wormation does not automatically run it again.</p>
+          </section>
+          <section class="feature-example" aria-labelledby="example-title">
+            <h2 id="example-title">Check a service on a schedule</h2>
+            <p>Call an approved, read-only status check on a host you manage. If the check reports an error, route the result to your team’s notification step.</p>
+          </section>
+        </div>
+        <nav class="feature-related" aria-label="Related features">
+          <strong>Related features</strong>
+          <a href="./visual-workflow-builder.html">Visual workflow builder</a>
+          <a href="./self-hosting.html">Self-hosting</a>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Wormation · MIT-licensed</span>
+        <a href="https://github.com/wormation/wormation/releases">Release notes</a>
+      </div>
+    </footer>
+  </body>
+</html>
